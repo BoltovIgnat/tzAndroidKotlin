@@ -1,0 +1,14 @@
+<resources>
+    <color name="main_bg">#F7F7FB</color>
+    <color name="main_surface">#FFFFFF</color>
+    <color name="main_text_primary">#1A1A22</color>
+    <color name="main_text_secondary">#6E6E80</color>
+    <color name="main_border">#E6E7EF</color>
+    <color name="main_purple">#4B35E1</color>
+    <color name="main_purple_soft">#EFECFF</color>
+    <color name="main_green">#12B76A</color>
+    <color name="main_green_soft">#E7F8EF</color>
+    <color name="main_gray_soft">#F1F2F7</color>
+    <color name="main_gray_icon">#9B9DB0</color>
+    <color name="main_card_shadow">#140F2B1A</color>
+</resources>

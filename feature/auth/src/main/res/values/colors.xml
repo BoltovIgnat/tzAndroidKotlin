@@ -1,0 +1,13 @@
+<resources>
+    <color name="auth_bg">#F7F7FB</color>
+    <color name="auth_surface">#FFFFFF</color>
+    <color name="auth_title">#1A1A22</color>
+    <color name="auth_body">#6E6E80</color>
+    <color name="auth_primary">#4B35E1</color>
+    <color name="auth_primary_disabled">#C9C6EA</color>
+    <color name="auth_primary_text_disabled">#FAFAFF</color>
+    <color name="auth_border">#E3E4EC</color>
+    <color name="auth_input_bg">#FFFFFF</color>
+    <color name="auth_social_text">#232336</color>
+    <color name="auth_disabled_text">#B2B3BD</color>
+</resources>

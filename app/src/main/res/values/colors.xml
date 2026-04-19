@@ -1,0 +1,9 @@
+<resources>
+    <color name="purple_500">#4B35E1</color>
+    <color name="purple_700">#3B26C5</color>
+    <color name="green_like">#12B76A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#111111</color>
+    <color name="gray_100">#F7F7FB</color>
+    <color name="gray_300">#D0D5DD</color>
+</resources>
